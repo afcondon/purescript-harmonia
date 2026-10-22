@@ -44,7 +44,7 @@ import Data.Foldable (sum)
 -- | the rule (a module that voices some other way says so there).
 type Manifest =
   { firmware :: String
-  , module :: String
+  , moduleName :: String
   , maxNotes :: Int
   , pitch :: String
   , position :: String
