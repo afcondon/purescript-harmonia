@@ -109,6 +109,8 @@ module Harmonia.Recognise
   , scoreFloor
   , intervalWeight
   , extraCost
+  , missFactor
+  , rootBassBonus
   ) where
 
 import Prelude

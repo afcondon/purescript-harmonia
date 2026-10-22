@@ -9,9 +9,12 @@ import Effect (Effect)
 import Effect.Console (log)
 import Test.AnchorSpec (runAnchorTests)
 import Test.ChordSpec (runChordTests)
+import Test.FitSpec (runFitTests)
 import Test.FreedomSpec (runFreedomTests)
 import Test.GaloisSpec (runGaloisTests)
 import Test.GradedSpec (runGradedTests)
+import Test.LeadSpec (runLeadTests)
+import Test.ModuleTablesSpec (runModuleTablesTests)
 import Test.OpenVoicingSpec (runOpenVoicingTests, runSpreadTests)
 import Test.PaletteSpec (runPaletteTests)
 import Test.ProgressionSpec (runProgressionTests)
@@ -49,4 +52,7 @@ main = do
   runTrellisTests
   runScaleFitTests
   runSubstituteTests
+  runFitTests
+  runLeadTests
+  runModuleTablesTests
   log "\nAll Harmonia golden tests passed."
