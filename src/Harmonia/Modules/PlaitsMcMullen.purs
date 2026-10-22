@@ -13,6 +13,9 @@
 -- | `tools/module-tables` prints the firmware's C header and the JSON manifest
 -- | from these values, so the module, its manifest and Harmonia's own tests
 -- | describe one table and cannot drift apart.
+-- |
+-- | Every entry's `voicing` is `Nothing`: the firmware voices each chord at
+-- | play time with its port of `Harmonia.Lead`, so no entry has fixed notes.
 module Harmonia.Modules.PlaitsMcMullen
   ( modes
   , yellowSize
@@ -33,7 +36,7 @@ import Prelude
 
 import Data.Array as Array
 import Data.Array ((!!))
-import Data.Maybe (fromMaybe)
+import Data.Maybe (Maybe(..), fromMaybe)
 import Data.Tuple (Tuple(..))
 
 import Harmonia.Chord
@@ -95,6 +98,7 @@ yellowEntries mode =
       , intervals: pitchClasses (realize key dc)
       , root: chordRoot key dc
       , bass: chordBass key dc
+      , voicing: Nothing
       }
   in
     Array.mapWithIndex entry (Array.zip mcmullenYellow mcmullenYellowNames)
@@ -144,7 +148,7 @@ jazzEntries =
   in
     Array.mapWithIndex
       (\position (Tuple name dc) ->
-         { position, name, intervals: pitchClasses (realize key dc), root: 0, bass: 0 })
+         { position, name, intervals: pitchClasses (realize key dc), root: 0, bass: 0, voicing: Nothing })
       jazzRecipes
 
 jazzBank :: Bank

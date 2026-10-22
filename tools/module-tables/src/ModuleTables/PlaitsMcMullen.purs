@@ -210,7 +210,7 @@ voice w = (Array.foldl step { previous: Nothing, out: [] } w.moves).out
           , bass: bassNote entry.bass
           }
       }
-  fallback = { position: 0, name: "", intervals: [], root: 0, bass: 0 }
+  fallback = { position: 0, name: "", intervals: [], root: 0, bass: 0, voicing: Nothing }
 
 goldenSteps :: Array GoldenStep
 goldenSteps = Array.concatMap voice walks

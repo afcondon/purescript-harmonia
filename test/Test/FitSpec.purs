@@ -45,10 +45,10 @@ yellowSlot index mode =
     let
       Chord intervals = realize key chord
     in
-      { position, name, intervals, root: chordRoot key chord, bass: chordBass key chord }
+      { position, name, intervals, root: chordRoot key chord, bass: chordBass key chord, voicing: Nothing }
 
 rootedEntry :: Int -> String -> Array Int -> Entry
-rootedEntry position name intervals = { position, name, intervals, root: 0, bass: 0 }
+rootedEntry position name intervals = { position, name, intervals, root: 0, bass: 0, voicing: Nothing }
 
 testManifest :: Manifest
 testManifest =

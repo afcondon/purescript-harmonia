@@ -21,6 +21,7 @@ import Test.ProgressionSpec (runProgressionTests)
 import Test.PropSpec (runPropTests)
 import Test.QuantiseSpec (runQuantiseTests)
 import Test.RecogniseSpec (runRecogniseTests)
+import Test.RingsChordsSpec (runRingsChordsTests)
 import Test.ScaleFitSpec (runScaleFitTests)
 import Test.SubstituteSpec (runSubstituteTests)
 import Test.VoiceSpec (runVoiceTests)
@@ -55,4 +56,5 @@ main = do
   runFitTests
   runLeadTests
   runModuleTablesTests
+  runRingsChordsTests
   log "\nAll Harmonia golden tests passed."

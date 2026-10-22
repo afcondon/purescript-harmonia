@@ -28,19 +28,27 @@ import Node.Path as Path
 import Node.Process (argv, exit')
 
 import Harmonia.Modules.PlaitsMcMullen as PlaitsMcMullen
+import Harmonia.Modules.RingsChords as RingsChords
 import ModuleTables.Json (manifestJson, print)
 import ModuleTables.PlaitsMcMullen (goldenHeader, goldenSteps, tablesHeader)
+import ModuleTables.RingsChords as RingsChordsTables
 
 -- | One file a firmware needs. `key` is its command-line flag (`--key path`)
 -- | and must be unique across firmwares; `fileName` is its name under `--out`.
 type Output = { key :: String, fileName :: String, content :: String }
 
--- | Every firmware's outputs. A new firmware adds its entries here.
+-- | Every firmware's outputs. A new firmware adds its entries here. McMullen's
+-- | keep their original flat names under `--out`; later firmwares go in a
+-- | directory of their own, with the file names their tree uses, so
+-- | `out/<firmware>/` mirrors what gets copied across.
 outputs :: Array Output
 outputs =
   [ { key: "tables", fileName: "mcmullen_tables.h", content: tablesHeader }
   , { key: "golden", fileName: "mcmullen_golden.h", content: goldenHeader }
   , { key: "json", fileName: "plaits-mcmullen.json", content: print (manifestJson PlaitsMcMullen.manifest) }
+  , { key: "rings-chords-tables", fileName: "rings-chords/chord_tables.cc", content: RingsChordsTables.tablesSource }
+  , { key: "rings-chords-header", fileName: "rings-chords/chord_tables.h", content: RingsChordsTables.tablesHeader }
+  , { key: "rings-chords-json", fileName: "rings-chords/chords.json", content: print (manifestJson RingsChords.manifest) }
   ]
 
 type Plan = { out :: Maybe String, targets :: Array { key :: String, path :: String } }

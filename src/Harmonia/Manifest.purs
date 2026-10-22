@@ -21,6 +21,18 @@
 -- | transposes the whole entry with its pitch input, so the twelve
 -- | transpositions of every entry are all playable.
 -- |
+-- | ## Who voices the chord
+-- |
+-- | Some modules voice a chord themselves at play time (McMullen Plaits runs
+-- | `Harmonia.Lead` over the pitch classes, so where each note lands depends
+-- | on the chord before it). Others hold a fixed voicing per chord, designed
+-- | in register (Rings Chords: So What is a bass doubling plus a fourth stack,
+-- | `[-12, 0, 5, 10, 15, 19]`). Pitch classes cannot tell those two apart, and
+-- | software auditioning the module needs the notes it will actually hear, so
+-- | an entry carries its `voicing` when the module has one and `Nothing` when
+-- | it does not. `intervals` stays the pitch-class set either way, because
+-- | that is what matching a chord against the module (`Harmonia.Fit`) needs.
+-- |
 -- | Pure data, no codec: JSON printing lives in the tool, so this module stays
 -- | `Prelude`-only and builds on purerl.
 module Harmonia.Manifest
@@ -36,6 +48,7 @@ import Prelude
 
 import Data.Array (length)
 import Data.Foldable (sum)
+import Data.Maybe (Maybe)
 
 -- | Everything a module's firmware can play.
 -- |
@@ -87,12 +100,20 @@ type Slot =
 -- | reference, ascending; `root` and `bass` are pitch classes on the same
 -- | reference (the bass is a slash bass when the chord has one, else the
 -- | root). `position` is the 0-based step of the position control.
+-- |
+-- | `voicing` is the module's fixed voicing of the chord, when it has one:
+-- | semitones above the pitch reference (the root, 0), bottom to top, with
+-- | doublings allowed and notes below the root allowed (`-12` doubles the
+-- | root an octave down). Its pitch classes are exactly `intervals`.
+-- | `Nothing` when the module voices the chord itself, as McMullen Plaits
+-- | does through `Harmonia.Lead`.
 type Entry =
   { position :: Int
   , name :: String
   , intervals :: Array Int
   , root :: Int
   , bass :: Int
+  , voicing :: Maybe (Array Int)
   }
 
 -- | How many chords the manifest holds, counting each slot's entries once

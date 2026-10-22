@@ -4,6 +4,8 @@
 -- | people and diffed in two repositories: the layout is part of the product.
 -- | Objects break one field per line; arrays of plain values (an entry's
 -- | intervals, the style names) stay on one line, so a slot reads as a table.
+-- | An entry's `voicing` is always present, `null` when the module voices the
+-- | chord itself, so a reader never has to guess whether it was left out.
 module ModuleTables.Json
   ( Json(..)
   , print
@@ -14,6 +16,7 @@ import Prelude
 
 import Data.Array as Array
 import Data.Int (hexadecimal, toStringAs)
+import Data.Maybe (maybe)
 import Data.String (joinWith)
 import Data.String.CodeUnits (fromCharArray, toCharArray)
 import Data.Char (toCharCode)
@@ -22,7 +25,8 @@ import Data.Tuple (Tuple(..))
 import Harmonia.Manifest (Bank, Entry, Manifest, Slot)
 
 data Json
-  = JString String
+  = JNull
+  | JString String
   | JInt Int
   | JArray (Array Json)
   | JObject (Array (Tuple String Json))
@@ -33,6 +37,7 @@ print json = render "" json <> "\n"
 
 render :: String -> Json -> String
 render indent = case _ of
+  JNull -> "null"
   JString s -> quote s
   JInt n -> show n
   JArray items
@@ -50,6 +55,7 @@ render indent = case _ of
 
 isScalar :: Json -> Boolean
 isScalar = case _ of
+  JNull -> true
   JString _ -> true
   JInt _ -> true
   JArray _ -> false
@@ -107,4 +113,5 @@ entryJson e = JObject
   , Tuple "intervals" (JArray (map JInt e.intervals))
   , Tuple "root" (JInt e.root)
   , Tuple "bass" (JInt e.bass)
+  , Tuple "voicing" (maybe JNull (JArray <<< map JInt) e.voicing)
   ]

@@ -1,12 +1,18 @@
 #!/bin/sh
 # Regenerate every module table: the harmonia copies (out/ and manifests/) and
-# the firmware tree's copies, in one run. FIRMWARE overrides the firmware tree.
+# the McMullen firmware tree's copies, in one run. FIRMWARE overrides the
+# McMullen tree.
+#
+# Rings Chords is written only here (out/rings-chords/ and
+# manifests/rings-chords.json), never into its firmware tree: that tree's owner
+# copies the files across (see README.md).
 set -eu
 cd "$(dirname "$0")"
 FIRMWARE="${FIRMWARE:-../../../plaits-mcmullen}"
 spago run -- \
   --out out \
   --json manifests/plaits-mcmullen.json \
+  --rings-chords-json manifests/rings-chords.json \
   --tables "$FIRMWARE/plaits/dsp/chords/mcmullen_tables.h" \
   --golden "$FIRMWARE/plaits/test/mcmullen_golden.h" \
   --json "$FIRMWARE/mcmullen/plaits-mcmullen.json"
