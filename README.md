@@ -352,8 +352,9 @@ thin adapter could hand `harmonia`'s output to PSoM for notation and playback.
 
 - **Joe McMullen** — designer of the chord tables `mcmullenYellow` encodes.
   They are credited as "alt chord tables by Joe McMullen" in the alternative
-  Mutable Instruments firmware below, and the same 18-chord table also appears
-  in stock Plaits' Easter-egg chord mode.
+  Mutable Instruments firmware below. They are not in stock Plaits, whose
+  chord engine has Émilie Gillet's 11 chords, or Jon Butler's 17 when built
+  with `JON_CHORDS`.
 - **Lyle Mills** ([@lylepmills](https://github.com/lylepmills)) — alternative
   firmware for Mutable Instruments modules (Plaits, Rings, …) that ships
   McMullen's chord tables:
