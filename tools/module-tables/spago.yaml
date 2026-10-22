@@ -1,0 +1,30 @@
+package:
+  name: harmonia-module-tables
+  description: >
+    Prints the chord tables Harmonia holds for hardware modules: the C headers
+    a firmware is built from, its host-test golden vectors, and a JSON
+    manifest. Not published.
+  dependencies:
+    - prelude
+    - harmonia
+    - arrays
+    - foldable-traversable
+    - integers
+    - maybe
+    - strings
+    - tuples
+    - either
+    - effect
+    - console
+    - node-buffer
+    - node-fs
+    - node-path
+    - node-process
+  run:
+    main: Main
+workspace:
+  extraPackages:
+    harmonia:
+      path: ../..
+  packageSet:
+    registry: 77.13.1
