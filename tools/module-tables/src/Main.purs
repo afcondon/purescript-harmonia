@@ -30,7 +30,7 @@ import Node.Process (argv, exit')
 import Harmonia.Modules.PlaitsMcMullen as PlaitsMcMullen
 import Harmonia.Modules.RingsChords as RingsChords
 import ModuleTables.Json (manifestJson, print)
-import ModuleTables.PlaitsMcMullen (goldenHeader, goldenSteps, tablesHeader)
+import ModuleTables.PlaitsMcMullen (candidatesHeader, goldenHeader, goldenSteps, tablesHeader)
 import ModuleTables.RingsChords as RingsChordsTables
 
 -- | One file a firmware needs. `key` is its command-line flag (`--key path`)
@@ -44,6 +44,7 @@ type Output = { key :: String, fileName :: String, content :: String }
 outputs :: Array Output
 outputs =
   [ { key: "tables", fileName: "mcmullen_tables.h", content: tablesHeader }
+  , { key: "candidates", fileName: "mcmullen_candidates.h", content: candidatesHeader }
   , { key: "golden", fileName: "mcmullen_golden.h", content: goldenHeader }
   , { key: "json", fileName: "plaits-mcmullen.json", content: print (manifestJson PlaitsMcMullen.manifest) }
   , { key: "rings-chords-tables", fileName: "rings-chords/chord_tables.cc", content: RingsChordsTables.tablesSource }

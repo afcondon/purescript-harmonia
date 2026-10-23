@@ -18,6 +18,7 @@ typed in, and voiced at play time by the firmware's port of `Harmonia.Lead`
 | Flag | File | What it is |
 |---|---|---|
 | `--tables` | `mcmullen_tables.h` | the Yellow bank (18 chords in each of 16 modes) and the Jazz bank (20), as C |
+| `--candidates` | `mcmullen_candidates.h` | `Harmonia.Lead.candidates` for every chord of every slot in every style, so the firmware only chooses among them |
 | `--golden` | `mcmullen_golden.h` | host-test vectors: walks over every slot and style, voiced by `Harmonia.Lead`, that the firmware's C++ voicer must reproduce note for note |
 | `--json` | `plaits-mcmullen.json` | the manifest, for readers that are not PureScript |
 
@@ -71,6 +72,7 @@ spago run -- \
   --json manifests/plaits-mcmullen.json \
   --rings-chords-json manifests/rings-chords.json \
   --tables ../../../plaits-mcmullen/plaits/dsp/chords/mcmullen_tables.h \
+  --candidates ../../../plaits-mcmullen/plaits/dsp/chords/mcmullen_candidates.h \
   --golden ../../../plaits-mcmullen/plaits/test/mcmullen_golden.h \
   --json ../../../plaits-mcmullen/mcmullen/plaits-mcmullen.json
 ```

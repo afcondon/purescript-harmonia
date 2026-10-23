@@ -14,5 +14,6 @@ spago run -- \
   --json manifests/plaits-mcmullen.json \
   --rings-chords-json manifests/rings-chords.json \
   --tables "$FIRMWARE/plaits/dsp/chords/mcmullen_tables.h" \
+  --candidates "$FIRMWARE/plaits/dsp/chords/mcmullen_candidates.h" \
   --golden "$FIRMWARE/plaits/test/mcmullen_golden.h" \
   --json "$FIRMWARE/mcmullen/plaits-mcmullen.json"
