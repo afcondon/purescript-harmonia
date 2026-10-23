@@ -248,7 +248,7 @@ runFitTests = do
   let plaits = PlaitsMcMullen.manifest
       firstOf m = map (\x -> { bank: x.placement.bank, position: x.placement.position, transposition: x.placement.transposition, exact: x.exact }) (head m)
   assertEqual' "  McMullen Plaits: every entry at every transposition"
-    { actual: length (placements plaits), expected: (16 * 18 + 20) * 12 }
+    { actual: length (placements plaits), expected: (21 * 18 + 20) * 12 }
   assertEqual' "  McMullen Plaits: D13 (D F# C E B) → jazz 13, root D"
     { actual: firstOf (fit plaits (observeWithBass 2 [ 2, 6, 0, 4, 11 ]))
     , expected: Just { bank: "Jazz", position: 11, transposition: 2, exact: true }

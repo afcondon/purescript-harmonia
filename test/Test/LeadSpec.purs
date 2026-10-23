@@ -1,6 +1,6 @@
 -- | Tests for `Harmonia.Lead` — candidates, the choice among them, the bass.
 -- |
--- | The properties run over every chord the McMullen firmware holds (sixteen
+-- | The properties run over every chord the McMullen firmware holds (twenty-one
 -- | modes of the Yellow table plus the Jazz table) in every style, because
 -- | that is the corpus a firmware implementation will be compared on. The
 -- | goldens are worked by hand, so they say what the algorithm MEANS and not

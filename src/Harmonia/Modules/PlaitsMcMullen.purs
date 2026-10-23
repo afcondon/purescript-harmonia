@@ -3,8 +3,10 @@
 -- |
 -- | The firmware carries Joe McMullen's chord tables in two banks. The Yellow
 -- | bank is his scale-relative table (`mcmullenYellow`), realized once in each
--- | of sixteen modes, so the ring of LEDs picks a mode and the HARMONICS knob
--- | walks the table's positions within it. The Jazz bank is a single rooted
+-- | of twenty-one modes: the seven of the major scale (the panel's green
+-- | bank), and the seven of harmonic minor and of melodic minor (its red
+-- | bank, one parent scale at a time), so the buttons pick a mode and the
+-- | HARMONICS knob walks the table's positions within it. The Jazz bank is a single rooted
 -- | table of twenty chord qualities, played from whatever root the pitch input
 -- | gives.
 -- |
@@ -56,13 +58,16 @@ import Harmonia.Chord
 import Harmonia.Lead (styleName, styles)
 import Harmonia.Manifest (Bank, Entry, Manifest, Transposes(..))
 
--- | The sixteen modes of the Yellow bank, in the order the LED ring steps
--- | through them.
+-- | The twenty-one modes of the Yellow bank, in slot order: each parent
+-- | scale's seven modes from its first degree, as the panel's 7-position
+-- | ring steps through them.
 modes :: Array Mode
 modes =
   [ Ionian, Dorian, Phrygian, Lydian, Mixolydian, Aeolian, Locrian
-  , HarmonicMinor, MelodicMinor, PhrygianDominant, LydianDominant
-  , DorianSharp4, MixolydianFlat6, LydianAugmented, LocrianNat2, Altered
+  , HarmonicMinor, LocrianNat6, IonianSharp5, DorianSharp4
+  , PhrygianDominant, LydianSharp2, Ultralocrian
+  , MelodicMinor, DorianFlat2, LydianAugmented, LydianDominant
+  , MixolydianFlat6, LocrianNat2, Altered
   ]
 
 yellowSize :: Int
@@ -73,18 +78,20 @@ jazzSize = 20
 
 -- | The slot-selector index of the Jazz bank: one past the last mode.
 jazzSlot :: Int
-jazzSlot = 16
+jazzSlot = 21
 
 -- | Every slot the selector reaches, Yellow modes and Jazz together.
 slotCount :: Int
-slotCount = 17
+slotCount = 22
 
--- | How a person finds a Yellow slot on the panel: the first eight modes on
--- | green LEDs, the next eight on red.
+-- | How a person finds a Yellow slot on the panel: the bank is LED 8's
+-- | colour, the mode the lit one of LEDs 1-7. The red bank plays one parent
+-- | scale at a time, set by A + FREQUENCY.
 yellowPanel :: Int -> String
-yellowPanel slot =
-  if slot < 8 then "green LED " <> show (slot + 1)
-  else "red LED " <> show (slot - 7)
+yellowPanel slot
+  | slot < 7 = "green bank, LED " <> show (slot + 1)
+  | slot < 14 = "red bank (harmonic minor), LED " <> show (slot - 6)
+  | otherwise = "red bank (melodic minor), LED " <> show (slot - 13)
 
 -- | McMullen's table realized in one mode, with C as the tonic (the module
 -- | transposes it).
@@ -155,7 +162,7 @@ jazzBank :: Bank
 jazzBank =
   { name: "Jazz"
   , transposes: Rooted
-  , slots: [ { index: jazzSlot, name: "Jazz", panel: "all LEDs yellow", entries: jazzEntries } ]
+  , slots: [ { index: jazzSlot, name: "Jazz", panel: "yellow bank (LED 8 yellow)", entries: jazzEntries } ]
   }
 
 -- | The entries at a slot-selector index (0..15 Yellow, 16 Jazz); empty for

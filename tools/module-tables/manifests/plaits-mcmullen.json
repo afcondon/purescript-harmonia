@@ -14,7 +14,7 @@
         {
           "index": 0,
           "name": "Ionian",
-          "panel": "green LED 1",
+          "panel": "green bank, LED 1",
           "entries": [
             {
               "position": 0,
@@ -165,7 +165,7 @@
         {
           "index": 1,
           "name": "Dorian",
-          "panel": "green LED 2",
+          "panel": "green bank, LED 2",
           "entries": [
             {
               "position": 0,
@@ -316,7 +316,7 @@
         {
           "index": 2,
           "name": "Phrygian",
-          "panel": "green LED 3",
+          "panel": "green bank, LED 3",
           "entries": [
             {
               "position": 0,
@@ -467,7 +467,7 @@
         {
           "index": 3,
           "name": "Lydian",
-          "panel": "green LED 4",
+          "panel": "green bank, LED 4",
           "entries": [
             {
               "position": 0,
@@ -618,7 +618,7 @@
         {
           "index": 4,
           "name": "Mixolydian",
-          "panel": "green LED 5",
+          "panel": "green bank, LED 5",
           "entries": [
             {
               "position": 0,
@@ -769,7 +769,7 @@
         {
           "index": 5,
           "name": "Aeolian",
-          "panel": "green LED 6",
+          "panel": "green bank, LED 6",
           "entries": [
             {
               "position": 0,
@@ -920,7 +920,7 @@
         {
           "index": 6,
           "name": "Locrian",
-          "panel": "green LED 7",
+          "panel": "green bank, LED 7",
           "entries": [
             {
               "position": 0,
@@ -1071,7 +1071,7 @@
         {
           "index": 7,
           "name": "HarmonicMinor",
-          "panel": "green LED 8",
+          "panel": "red bank (harmonic minor), LED 1",
           "entries": [
             {
               "position": 0,
@@ -1221,8 +1221,310 @@
         },
         {
           "index": 8,
-          "name": "MelodicMinor",
-          "panel": "red LED 1",
+          "name": "LocrianNat6",
+          "panel": "red bank (harmonic minor), LED 2",
+          "entries": [
+            {
+              "position": 0,
+              "name": "iv6/9",
+              "intervals": [0, 2, 5, 7, 8],
+              "root": 5,
+              "bass": 5,
+              "voicing": null
+            },
+            {
+              "position": 1,
+              "name": "iiø",
+              "intervals": [1, 6, 7, 11],
+              "root": 1,
+              "bass": 1,
+              "voicing": null
+            },
+            {
+              "position": 2,
+              "name": "♭VII6",
+              "intervals": [2, 5, 7, 10],
+              "root": 10,
+              "bass": 10,
+              "voicing": null
+            },
+            {
+              "position": 3,
+              "name": "v11",
+              "intervals": [1, 6, 9, 11],
+              "root": 6,
+              "bass": 6,
+              "voicing": null
+            },
+            {
+              "position": 4,
+              "name": "♭III+4",
+              "intervals": [3, 7, 8, 10],
+              "root": 3,
+              "bass": 3,
+              "voicing": null
+            },
+            {
+              "position": 5,
+              "name": "i♭13",
+              "intervals": [0, 3, 7, 8],
+              "root": 0,
+              "bass": 0,
+              "voicing": null
+            },
+            {
+              "position": 6,
+              "name": "♭VI♯11",
+              "intervals": [0, 2, 3, 8],
+              "root": 8,
+              "bass": 8,
+              "voicing": null
+            },
+            {
+              "position": 7,
+              "name": "iv6",
+              "intervals": [0, 2, 5, 8],
+              "root": 5,
+              "bass": 5,
+              "voicing": null
+            },
+            {
+              "position": 8,
+              "name": "ii°",
+              "intervals": [1, 4, 7],
+              "root": 1,
+              "bass": 1,
+              "voicing": null
+            },
+            {
+              "position": 9,
+              "name": "vii°",
+              "intervals": [1, 4, 10],
+              "root": 10,
+              "bass": 10,
+              "voicing": null
+            },
+            {
+              "position": 10,
+              "name": "V7",
+              "intervals": [1, 4, 6, 10],
+              "root": 6,
+              "bass": 6,
+              "voicing": null
+            },
+            {
+              "position": 11,
+              "name": "iii♭9",
+              "intervals": [3, 4, 6, 10],
+              "root": 3,
+              "bass": 3,
+              "voicing": null
+            },
+            {
+              "position": 12,
+              "name": "Imaj7",
+              "intervals": [0, 4, 7, 11],
+              "root": 0,
+              "bass": 0,
+              "voicing": null
+            },
+            {
+              "position": 13,
+              "name": "vi9",
+              "intervals": [0, 4, 7, 9, 11],
+              "root": 9,
+              "bass": 9,
+              "voicing": null
+            },
+            {
+              "position": 14,
+              "name": "IVmaj9",
+              "intervals": [0, 4, 5, 7, 9],
+              "root": 5,
+              "bass": 5,
+              "voicing": null
+            },
+            {
+              "position": 15,
+              "name": "ii7",
+              "intervals": [1, 4, 8, 11],
+              "root": 1,
+              "bass": 1,
+              "voicing": null
+            },
+            {
+              "position": 16,
+              "name": "Imaj7/7",
+              "intervals": [0, 5, 7, 10, 11],
+              "root": 0,
+              "bass": 10,
+              "voicing": null
+            },
+            {
+              "position": 17,
+              "name": "V7sus4",
+              "intervals": [1, 4, 6, 11],
+              "root": 6,
+              "bass": 6,
+              "voicing": null
+            }
+          ]
+        },
+        {
+          "index": 9,
+          "name": "IonianSharp5",
+          "panel": "red bank (harmonic minor), LED 3",
+          "entries": [
+            {
+              "position": 0,
+              "name": "iv6/9",
+              "intervals": [0, 2, 5, 7, 8],
+              "root": 5,
+              "bass": 5,
+              "voicing": null
+            },
+            {
+              "position": 1,
+              "name": "iiø",
+              "intervals": [0, 2, 7, 8],
+              "root": 2,
+              "bass": 2,
+              "voicing": null
+            },
+            {
+              "position": 2,
+              "name": "♭VII6",
+              "intervals": [2, 5, 7, 10],
+              "root": 10,
+              "bass": 10,
+              "voicing": null
+            },
+            {
+              "position": 3,
+              "name": "v11",
+              "intervals": [1, 3, 8, 11],
+              "root": 8,
+              "bass": 8,
+              "voicing": null
+            },
+            {
+              "position": 4,
+              "name": "♭III+4",
+              "intervals": [3, 7, 8, 10],
+              "root": 3,
+              "bass": 3,
+              "voicing": null
+            },
+            {
+              "position": 5,
+              "name": "i♭13",
+              "intervals": [0, 3, 7, 8],
+              "root": 0,
+              "bass": 0,
+              "voicing": null
+            },
+            {
+              "position": 6,
+              "name": "♭VI♯11",
+              "intervals": [0, 2, 3, 8],
+              "root": 8,
+              "bass": 8,
+              "voicing": null
+            },
+            {
+              "position": 7,
+              "name": "iv6",
+              "intervals": [0, 2, 5, 8],
+              "root": 5,
+              "bass": 5,
+              "voicing": null
+            },
+            {
+              "position": 8,
+              "name": "ii°",
+              "intervals": [2, 5, 8],
+              "root": 2,
+              "bass": 2,
+              "voicing": null
+            },
+            {
+              "position": 9,
+              "name": "vii°",
+              "intervals": [2, 5, 11],
+              "root": 11,
+              "bass": 11,
+              "voicing": null
+            },
+            {
+              "position": 10,
+              "name": "V7",
+              "intervals": [0, 3, 6, 8],
+              "root": 8,
+              "bass": 8,
+              "voicing": null
+            },
+            {
+              "position": 11,
+              "name": "iii♭9",
+              "intervals": [4, 5, 7, 11],
+              "root": 4,
+              "bass": 4,
+              "voicing": null
+            },
+            {
+              "position": 12,
+              "name": "Imaj7",
+              "intervals": [0, 4, 7, 11],
+              "root": 0,
+              "bass": 0,
+              "voicing": null
+            },
+            {
+              "position": 13,
+              "name": "vi9",
+              "intervals": [0, 4, 7, 9, 11],
+              "root": 9,
+              "bass": 9,
+              "voicing": null
+            },
+            {
+              "position": 14,
+              "name": "IVmaj9",
+              "intervals": [0, 4, 5, 7, 9],
+              "root": 5,
+              "bass": 5,
+              "voicing": null
+            },
+            {
+              "position": 15,
+              "name": "ii7",
+              "intervals": [0, 2, 5, 9],
+              "root": 2,
+              "bass": 2,
+              "voicing": null
+            },
+            {
+              "position": 16,
+              "name": "Imaj7/7",
+              "intervals": [0, 5, 7, 11],
+              "root": 0,
+              "bass": 11,
+              "voicing": null
+            },
+            {
+              "position": 17,
+              "name": "V7sus4",
+              "intervals": [1, 3, 6, 8],
+              "root": 8,
+              "bass": 8,
+              "voicing": null
+            }
+          ]
+        },
+        {
+          "index": 10,
+          "name": "DorianSharp4",
+          "panel": "red bank (harmonic minor), LED 4",
           "entries": [
             {
               "position": 0,
@@ -1299,9 +1601,9 @@
             {
               "position": 9,
               "name": "vii°",
-              "intervals": [2, 5, 11],
-              "root": 11,
-              "bass": 11,
+              "intervals": [1, 4, 10],
+              "root": 10,
+              "bass": 10,
               "voicing": null
             },
             {
@@ -1339,9 +1641,9 @@
             {
               "position": 14,
               "name": "IVmaj9",
-              "intervals": [0, 4, 5, 7, 9],
-              "root": 5,
-              "bass": 5,
+              "intervals": [1, 5, 6, 8, 10],
+              "root": 6,
+              "bass": 6,
               "voicing": null
             },
             {
@@ -1355,9 +1657,9 @@
             {
               "position": 16,
               "name": "Imaj7/7",
-              "intervals": [0, 5, 7, 11],
+              "intervals": [0, 5, 7, 10, 11],
               "root": 0,
-              "bass": 11,
+              "bass": 10,
               "voicing": null
             },
             {
@@ -1371,9 +1673,9 @@
           ]
         },
         {
-          "index": 9,
+          "index": 11,
           "name": "PhrygianDominant",
-          "panel": "red LED 2",
+          "panel": "red bank (harmonic minor), LED 5",
           "entries": [
             {
               "position": 0,
@@ -1522,9 +1824,311 @@
           ]
         },
         {
-          "index": 10,
-          "name": "LydianDominant",
-          "panel": "red LED 3",
+          "index": 12,
+          "name": "LydianSharp2",
+          "panel": "red bank (harmonic minor), LED 6",
+          "entries": [
+            {
+              "position": 0,
+              "name": "iv6/9",
+              "intervals": [0, 2, 5, 7, 8],
+              "root": 5,
+              "bass": 5,
+              "voicing": null
+            },
+            {
+              "position": 1,
+              "name": "iiø",
+              "intervals": [1, 3, 8, 9],
+              "root": 3,
+              "bass": 3,
+              "voicing": null
+            },
+            {
+              "position": 2,
+              "name": "♭VII6",
+              "intervals": [2, 5, 7, 10],
+              "root": 10,
+              "bass": 10,
+              "voicing": null
+            },
+            {
+              "position": 3,
+              "name": "v11",
+              "intervals": [0, 2, 7, 10],
+              "root": 7,
+              "bass": 7,
+              "voicing": null
+            },
+            {
+              "position": 4,
+              "name": "♭III+4",
+              "intervals": [3, 7, 8, 10],
+              "root": 3,
+              "bass": 3,
+              "voicing": null
+            },
+            {
+              "position": 5,
+              "name": "i♭13",
+              "intervals": [0, 3, 7, 8],
+              "root": 0,
+              "bass": 0,
+              "voicing": null
+            },
+            {
+              "position": 6,
+              "name": "♭VI♯11",
+              "intervals": [0, 2, 3, 8],
+              "root": 8,
+              "bass": 8,
+              "voicing": null
+            },
+            {
+              "position": 7,
+              "name": "iv6",
+              "intervals": [0, 2, 5, 8],
+              "root": 5,
+              "bass": 5,
+              "voicing": null
+            },
+            {
+              "position": 8,
+              "name": "ii°",
+              "intervals": [3, 6, 9],
+              "root": 3,
+              "bass": 3,
+              "voicing": null
+            },
+            {
+              "position": 9,
+              "name": "vii°",
+              "intervals": [2, 5, 11],
+              "root": 11,
+              "bass": 11,
+              "voicing": null
+            },
+            {
+              "position": 10,
+              "name": "V7",
+              "intervals": [2, 5, 7, 11],
+              "root": 7,
+              "bass": 7,
+              "voicing": null
+            },
+            {
+              "position": 11,
+              "name": "iii♭9",
+              "intervals": [4, 5, 7, 11],
+              "root": 4,
+              "bass": 4,
+              "voicing": null
+            },
+            {
+              "position": 12,
+              "name": "Imaj7",
+              "intervals": [0, 4, 7, 11],
+              "root": 0,
+              "bass": 0,
+              "voicing": null
+            },
+            {
+              "position": 13,
+              "name": "vi9",
+              "intervals": [0, 4, 7, 9, 11],
+              "root": 9,
+              "bass": 9,
+              "voicing": null
+            },
+            {
+              "position": 14,
+              "name": "IVmaj9",
+              "intervals": [1, 5, 6, 8, 10],
+              "root": 6,
+              "bass": 6,
+              "voicing": null
+            },
+            {
+              "position": 15,
+              "name": "ii7",
+              "intervals": [1, 3, 6, 10],
+              "root": 3,
+              "bass": 3,
+              "voicing": null
+            },
+            {
+              "position": 16,
+              "name": "Imaj7/7",
+              "intervals": [0, 5, 7, 11],
+              "root": 0,
+              "bass": 11,
+              "voicing": null
+            },
+            {
+              "position": 17,
+              "name": "V7sus4",
+              "intervals": [0, 2, 5, 7],
+              "root": 7,
+              "bass": 7,
+              "voicing": null
+            }
+          ]
+        },
+        {
+          "index": 13,
+          "name": "Ultralocrian",
+          "panel": "red bank (harmonic minor), LED 7",
+          "entries": [
+            {
+              "position": 0,
+              "name": "iv6/9",
+              "intervals": [0, 2, 5, 7, 8],
+              "root": 5,
+              "bass": 5,
+              "voicing": null
+            },
+            {
+              "position": 1,
+              "name": "iiø",
+              "intervals": [1, 6, 7, 11],
+              "root": 1,
+              "bass": 1,
+              "voicing": null
+            },
+            {
+              "position": 2,
+              "name": "♭VII6",
+              "intervals": [2, 5, 7, 10],
+              "root": 10,
+              "bass": 10,
+              "voicing": null
+            },
+            {
+              "position": 3,
+              "name": "v11",
+              "intervals": [1, 6, 9, 11],
+              "root": 6,
+              "bass": 6,
+              "voicing": null
+            },
+            {
+              "position": 4,
+              "name": "♭III+4",
+              "intervals": [3, 7, 8, 10],
+              "root": 3,
+              "bass": 3,
+              "voicing": null
+            },
+            {
+              "position": 5,
+              "name": "i♭13",
+              "intervals": [0, 3, 7, 8],
+              "root": 0,
+              "bass": 0,
+              "voicing": null
+            },
+            {
+              "position": 6,
+              "name": "♭VI♯11",
+              "intervals": [0, 2, 3, 8],
+              "root": 8,
+              "bass": 8,
+              "voicing": null
+            },
+            {
+              "position": 7,
+              "name": "iv6",
+              "intervals": [0, 2, 5, 8],
+              "root": 5,
+              "bass": 5,
+              "voicing": null
+            },
+            {
+              "position": 8,
+              "name": "ii°",
+              "intervals": [1, 4, 7],
+              "root": 1,
+              "bass": 1,
+              "voicing": null
+            },
+            {
+              "position": 9,
+              "name": "vii°",
+              "intervals": [0, 3, 9],
+              "root": 9,
+              "bass": 9,
+              "voicing": null
+            },
+            {
+              "position": 10,
+              "name": "V7",
+              "intervals": [1, 4, 6, 10],
+              "root": 6,
+              "bass": 6,
+              "voicing": null
+            },
+            {
+              "position": 11,
+              "name": "iii♭9",
+              "intervals": [3, 4, 6, 10],
+              "root": 3,
+              "bass": 3,
+              "voicing": null
+            },
+            {
+              "position": 12,
+              "name": "Imaj7",
+              "intervals": [0, 4, 7, 11],
+              "root": 0,
+              "bass": 0,
+              "voicing": null
+            },
+            {
+              "position": 13,
+              "name": "vi9",
+              "intervals": [3, 6, 8, 10, 11],
+              "root": 8,
+              "bass": 8,
+              "voicing": null
+            },
+            {
+              "position": 14,
+              "name": "IVmaj9",
+              "intervals": [3, 4, 6, 8, 11],
+              "root": 4,
+              "bass": 4,
+              "voicing": null
+            },
+            {
+              "position": 15,
+              "name": "ii7",
+              "intervals": [1, 4, 8, 11],
+              "root": 1,
+              "bass": 1,
+              "voicing": null
+            },
+            {
+              "position": 16,
+              "name": "Imaj7/7",
+              "intervals": [0, 5, 7, 9, 11],
+              "root": 0,
+              "bass": 9,
+              "voicing": null
+            },
+            {
+              "position": 17,
+              "name": "V7sus4",
+              "intervals": [1, 4, 6, 11],
+              "root": 6,
+              "bass": 6,
+              "voicing": null
+            }
+          ]
+        },
+        {
+          "index": 14,
+          "name": "MelodicMinor",
+          "panel": "red bank (melodic minor), LED 1",
           "entries": [
             {
               "position": 0,
@@ -1601,9 +2205,9 @@
             {
               "position": 9,
               "name": "vii°",
-              "intervals": [1, 4, 10],
-              "root": 10,
-              "bass": 10,
+              "intervals": [2, 5, 11],
+              "root": 11,
+              "bass": 11,
               "voicing": null
             },
             {
@@ -1617,9 +2221,9 @@
             {
               "position": 11,
               "name": "iii♭9",
-              "intervals": [4, 5, 7, 11],
-              "root": 4,
-              "bass": 4,
+              "intervals": [3, 4, 6, 10],
+              "root": 3,
+              "bass": 3,
               "voicing": null
             },
             {
@@ -1641,9 +2245,9 @@
             {
               "position": 14,
               "name": "IVmaj9",
-              "intervals": [1, 5, 6, 8, 10],
-              "root": 6,
-              "bass": 6,
+              "intervals": [0, 4, 5, 7, 9],
+              "root": 5,
+              "bass": 5,
               "voicing": null
             },
             {
@@ -1657,9 +2261,9 @@
             {
               "position": 16,
               "name": "Imaj7/7",
-              "intervals": [0, 5, 7, 10, 11],
+              "intervals": [0, 5, 7, 11],
               "root": 0,
-              "bass": 10,
+              "bass": 11,
               "voicing": null
             },
             {
@@ -1673,9 +2277,9 @@
           ]
         },
         {
-          "index": 11,
-          "name": "DorianSharp4",
-          "panel": "red LED 4",
+          "index": 15,
+          "name": "DorianFlat2",
+          "panel": "red bank (melodic minor), LED 2",
           "entries": [
             {
               "position": 0,
@@ -1688,9 +2292,9 @@
             {
               "position": 1,
               "name": "iiø",
-              "intervals": [0, 2, 7, 8],
-              "root": 2,
-              "bass": 2,
+              "intervals": [1, 6, 7, 11],
+              "root": 1,
+              "bass": 1,
               "voicing": null
             },
             {
@@ -1744,9 +2348,9 @@
             {
               "position": 8,
               "name": "ii°",
-              "intervals": [2, 5, 8],
-              "root": 2,
-              "bass": 2,
+              "intervals": [1, 4, 7],
+              "root": 1,
+              "bass": 1,
               "voicing": null
             },
             {
@@ -1792,157 +2396,6 @@
             {
               "position": 14,
               "name": "IVmaj9",
-              "intervals": [1, 5, 6, 8, 10],
-              "root": 6,
-              "bass": 6,
-              "voicing": null
-            },
-            {
-              "position": 15,
-              "name": "ii7",
-              "intervals": [0, 2, 5, 9],
-              "root": 2,
-              "bass": 2,
-              "voicing": null
-            },
-            {
-              "position": 16,
-              "name": "Imaj7/7",
-              "intervals": [0, 5, 7, 10, 11],
-              "root": 0,
-              "bass": 10,
-              "voicing": null
-            },
-            {
-              "position": 17,
-              "name": "V7sus4",
-              "intervals": [0, 2, 5, 7],
-              "root": 7,
-              "bass": 7,
-              "voicing": null
-            }
-          ]
-        },
-        {
-          "index": 12,
-          "name": "MixolydianFlat6",
-          "panel": "red LED 5",
-          "entries": [
-            {
-              "position": 0,
-              "name": "iv6/9",
-              "intervals": [0, 2, 5, 7, 8],
-              "root": 5,
-              "bass": 5,
-              "voicing": null
-            },
-            {
-              "position": 1,
-              "name": "iiø",
-              "intervals": [0, 2, 7, 8],
-              "root": 2,
-              "bass": 2,
-              "voicing": null
-            },
-            {
-              "position": 2,
-              "name": "♭VII6",
-              "intervals": [2, 5, 7, 10],
-              "root": 10,
-              "bass": 10,
-              "voicing": null
-            },
-            {
-              "position": 3,
-              "name": "v11",
-              "intervals": [0, 2, 7, 10],
-              "root": 7,
-              "bass": 7,
-              "voicing": null
-            },
-            {
-              "position": 4,
-              "name": "♭III+4",
-              "intervals": [3, 7, 8, 10],
-              "root": 3,
-              "bass": 3,
-              "voicing": null
-            },
-            {
-              "position": 5,
-              "name": "i♭13",
-              "intervals": [0, 3, 7, 8],
-              "root": 0,
-              "bass": 0,
-              "voicing": null
-            },
-            {
-              "position": 6,
-              "name": "♭VI♯11",
-              "intervals": [0, 2, 3, 8],
-              "root": 8,
-              "bass": 8,
-              "voicing": null
-            },
-            {
-              "position": 7,
-              "name": "iv6",
-              "intervals": [0, 2, 5, 8],
-              "root": 5,
-              "bass": 5,
-              "voicing": null
-            },
-            {
-              "position": 8,
-              "name": "ii°",
-              "intervals": [2, 5, 8],
-              "root": 2,
-              "bass": 2,
-              "voicing": null
-            },
-            {
-              "position": 9,
-              "name": "vii°",
-              "intervals": [1, 4, 10],
-              "root": 10,
-              "bass": 10,
-              "voicing": null
-            },
-            {
-              "position": 10,
-              "name": "V7",
-              "intervals": [2, 5, 7, 11],
-              "root": 7,
-              "bass": 7,
-              "voicing": null
-            },
-            {
-              "position": 11,
-              "name": "iii♭9",
-              "intervals": [4, 5, 7, 11],
-              "root": 4,
-              "bass": 4,
-              "voicing": null
-            },
-            {
-              "position": 12,
-              "name": "Imaj7",
-              "intervals": [0, 4, 7, 11],
-              "root": 0,
-              "bass": 0,
-              "voicing": null
-            },
-            {
-              "position": 13,
-              "name": "vi9",
-              "intervals": [3, 6, 8, 10, 11],
-              "root": 8,
-              "bass": 8,
-              "voicing": null
-            },
-            {
-              "position": 14,
-              "name": "IVmaj9",
               "intervals": [0, 4, 5, 7, 9],
               "root": 5,
               "bass": 5,
@@ -1951,9 +2404,9 @@
             {
               "position": 15,
               "name": "ii7",
-              "intervals": [0, 2, 5, 9],
-              "root": 2,
-              "bass": 2,
+              "intervals": [1, 4, 8, 11],
+              "root": 1,
+              "bass": 1,
               "voicing": null
             },
             {
@@ -1975,9 +2428,9 @@
           ]
         },
         {
-          "index": 13,
+          "index": 16,
           "name": "LydianAugmented",
-          "panel": "red LED 6",
+          "panel": "red bank (melodic minor), LED 3",
           "entries": [
             {
               "position": 0,
@@ -2126,9 +2579,311 @@
           ]
         },
         {
-          "index": 14,
+          "index": 17,
+          "name": "LydianDominant",
+          "panel": "red bank (melodic minor), LED 4",
+          "entries": [
+            {
+              "position": 0,
+              "name": "iv6/9",
+              "intervals": [0, 2, 5, 7, 8],
+              "root": 5,
+              "bass": 5,
+              "voicing": null
+            },
+            {
+              "position": 1,
+              "name": "iiø",
+              "intervals": [0, 2, 7, 8],
+              "root": 2,
+              "bass": 2,
+              "voicing": null
+            },
+            {
+              "position": 2,
+              "name": "♭VII6",
+              "intervals": [2, 5, 7, 10],
+              "root": 10,
+              "bass": 10,
+              "voicing": null
+            },
+            {
+              "position": 3,
+              "name": "v11",
+              "intervals": [0, 2, 7, 10],
+              "root": 7,
+              "bass": 7,
+              "voicing": null
+            },
+            {
+              "position": 4,
+              "name": "♭III+4",
+              "intervals": [3, 7, 8, 10],
+              "root": 3,
+              "bass": 3,
+              "voicing": null
+            },
+            {
+              "position": 5,
+              "name": "i♭13",
+              "intervals": [0, 3, 7, 8],
+              "root": 0,
+              "bass": 0,
+              "voicing": null
+            },
+            {
+              "position": 6,
+              "name": "♭VI♯11",
+              "intervals": [0, 2, 3, 8],
+              "root": 8,
+              "bass": 8,
+              "voicing": null
+            },
+            {
+              "position": 7,
+              "name": "iv6",
+              "intervals": [0, 2, 5, 8],
+              "root": 5,
+              "bass": 5,
+              "voicing": null
+            },
+            {
+              "position": 8,
+              "name": "ii°",
+              "intervals": [2, 5, 8],
+              "root": 2,
+              "bass": 2,
+              "voicing": null
+            },
+            {
+              "position": 9,
+              "name": "vii°",
+              "intervals": [1, 4, 10],
+              "root": 10,
+              "bass": 10,
+              "voicing": null
+            },
+            {
+              "position": 10,
+              "name": "V7",
+              "intervals": [2, 5, 7, 11],
+              "root": 7,
+              "bass": 7,
+              "voicing": null
+            },
+            {
+              "position": 11,
+              "name": "iii♭9",
+              "intervals": [4, 5, 7, 11],
+              "root": 4,
+              "bass": 4,
+              "voicing": null
+            },
+            {
+              "position": 12,
+              "name": "Imaj7",
+              "intervals": [0, 4, 7, 11],
+              "root": 0,
+              "bass": 0,
+              "voicing": null
+            },
+            {
+              "position": 13,
+              "name": "vi9",
+              "intervals": [0, 4, 7, 9, 11],
+              "root": 9,
+              "bass": 9,
+              "voicing": null
+            },
+            {
+              "position": 14,
+              "name": "IVmaj9",
+              "intervals": [1, 5, 6, 8, 10],
+              "root": 6,
+              "bass": 6,
+              "voicing": null
+            },
+            {
+              "position": 15,
+              "name": "ii7",
+              "intervals": [0, 2, 5, 9],
+              "root": 2,
+              "bass": 2,
+              "voicing": null
+            },
+            {
+              "position": 16,
+              "name": "Imaj7/7",
+              "intervals": [0, 5, 7, 10, 11],
+              "root": 0,
+              "bass": 10,
+              "voicing": null
+            },
+            {
+              "position": 17,
+              "name": "V7sus4",
+              "intervals": [0, 2, 5, 7],
+              "root": 7,
+              "bass": 7,
+              "voicing": null
+            }
+          ]
+        },
+        {
+          "index": 18,
+          "name": "MixolydianFlat6",
+          "panel": "red bank (melodic minor), LED 5",
+          "entries": [
+            {
+              "position": 0,
+              "name": "iv6/9",
+              "intervals": [0, 2, 5, 7, 8],
+              "root": 5,
+              "bass": 5,
+              "voicing": null
+            },
+            {
+              "position": 1,
+              "name": "iiø",
+              "intervals": [0, 2, 7, 8],
+              "root": 2,
+              "bass": 2,
+              "voicing": null
+            },
+            {
+              "position": 2,
+              "name": "♭VII6",
+              "intervals": [2, 5, 7, 10],
+              "root": 10,
+              "bass": 10,
+              "voicing": null
+            },
+            {
+              "position": 3,
+              "name": "v11",
+              "intervals": [0, 2, 7, 10],
+              "root": 7,
+              "bass": 7,
+              "voicing": null
+            },
+            {
+              "position": 4,
+              "name": "♭III+4",
+              "intervals": [3, 7, 8, 10],
+              "root": 3,
+              "bass": 3,
+              "voicing": null
+            },
+            {
+              "position": 5,
+              "name": "i♭13",
+              "intervals": [0, 3, 7, 8],
+              "root": 0,
+              "bass": 0,
+              "voicing": null
+            },
+            {
+              "position": 6,
+              "name": "♭VI♯11",
+              "intervals": [0, 2, 3, 8],
+              "root": 8,
+              "bass": 8,
+              "voicing": null
+            },
+            {
+              "position": 7,
+              "name": "iv6",
+              "intervals": [0, 2, 5, 8],
+              "root": 5,
+              "bass": 5,
+              "voicing": null
+            },
+            {
+              "position": 8,
+              "name": "ii°",
+              "intervals": [2, 5, 8],
+              "root": 2,
+              "bass": 2,
+              "voicing": null
+            },
+            {
+              "position": 9,
+              "name": "vii°",
+              "intervals": [1, 4, 10],
+              "root": 10,
+              "bass": 10,
+              "voicing": null
+            },
+            {
+              "position": 10,
+              "name": "V7",
+              "intervals": [2, 5, 7, 11],
+              "root": 7,
+              "bass": 7,
+              "voicing": null
+            },
+            {
+              "position": 11,
+              "name": "iii♭9",
+              "intervals": [4, 5, 7, 11],
+              "root": 4,
+              "bass": 4,
+              "voicing": null
+            },
+            {
+              "position": 12,
+              "name": "Imaj7",
+              "intervals": [0, 4, 7, 11],
+              "root": 0,
+              "bass": 0,
+              "voicing": null
+            },
+            {
+              "position": 13,
+              "name": "vi9",
+              "intervals": [3, 6, 8, 10, 11],
+              "root": 8,
+              "bass": 8,
+              "voicing": null
+            },
+            {
+              "position": 14,
+              "name": "IVmaj9",
+              "intervals": [0, 4, 5, 7, 9],
+              "root": 5,
+              "bass": 5,
+              "voicing": null
+            },
+            {
+              "position": 15,
+              "name": "ii7",
+              "intervals": [0, 2, 5, 9],
+              "root": 2,
+              "bass": 2,
+              "voicing": null
+            },
+            {
+              "position": 16,
+              "name": "Imaj7/7",
+              "intervals": [0, 5, 7, 10, 11],
+              "root": 0,
+              "bass": 10,
+              "voicing": null
+            },
+            {
+              "position": 17,
+              "name": "V7sus4",
+              "intervals": [0, 2, 5, 7],
+              "root": 7,
+              "bass": 7,
+              "voicing": null
+            }
+          ]
+        },
+        {
+          "index": 19,
           "name": "LocrianNat2",
-          "panel": "red LED 7",
+          "panel": "red bank (melodic minor), LED 6",
           "entries": [
             {
               "position": 0,
@@ -2277,9 +3032,9 @@
           ]
         },
         {
-          "index": 15,
+          "index": 20,
           "name": "Altered",
-          "panel": "red LED 8",
+          "panel": "red bank (melodic minor), LED 7",
           "entries": [
             {
               "position": 0,
@@ -2434,9 +3189,9 @@
       "transposes": "rooted",
       "slots": [
         {
-          "index": 16,
+          "index": 21,
           "name": "Jazz",
-          "panel": "all LEDs yellow",
+          "panel": "yellow bank (LED 8 yellow)",
           "entries": [
             {
               "position": 0,

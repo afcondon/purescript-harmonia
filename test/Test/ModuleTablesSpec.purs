@@ -85,8 +85,8 @@ runModuleTablesTests = do
     (all (\e -> e.root == 0 && e.bass == 0) jazzEntries)
 
   let everyEntry = concatMap entriesOf (range 0 (slotCount - 1))
-  assertEqual' "the manifest holds 16 x 18 + 20 entries"
-    { actual: entryCount manifest, expected: 16 * 18 + 20 }
+  assertEqual' "the manifest holds 21 x 18 + 20 entries"
+    { actual: entryCount manifest, expected: 21 * 18 + 20 }
   assertEqual' "and entriesOf reaches all of them"
     { actual: length everyEntry, expected: entryCount manifest }
   assertTrue' "no entry has more than 5 notes"
