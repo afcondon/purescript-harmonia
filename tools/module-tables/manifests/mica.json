@@ -1,6 +1,6 @@
 {
-  "firmware": "plaits-mcmullen",
-  "moduleName": "Mutable Instruments Plaits, McMullen firmware",
+  "firmware": "mica",
+  "moduleName": "Mutable Instruments Plaits, Mica firmware",
   "maxNotes": 5,
   "pitch": "FREQUENCY plus V/OCT (per the transpose setting) sets the Yellow key's tonic, or the Jazz chord's root.",
   "position": "HARMONICS (plus its CV) steps through the slot's entries; in the walk setting V/OCT adds one step per semitone.",

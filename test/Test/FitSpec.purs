@@ -242,22 +242,22 @@ runFitTests = do
   assertEqual' "  every placement of the module is named"
     { actual: all (\p -> p.name /= "") (placements testManifest), expected: true }
 
-  -- The real thing: the McMullen Plaits manifest, the one the firmware's
+  -- The real thing: the Mica manifest, the one the firmware's
   -- tables are generated from. The two chords the jazz bank exists for come
   -- back exact, on the bank and position the module plays them.
   let plaits = PlaitsMcMullen.manifest
       firstOf m = map (\x -> { bank: x.placement.bank, position: x.placement.position, transposition: x.placement.transposition, exact: x.exact }) (head m)
-  assertEqual' "  McMullen Plaits: every entry at every transposition"
+  assertEqual' "  Mica: every entry at every transposition"
     { actual: length (placements plaits), expected: (21 * 18 + 20) * 12 }
-  assertEqual' "  McMullen Plaits: D13 (D F# C E B) → jazz 13, root D"
+  assertEqual' "  Mica: D13 (D F# C E B) → jazz 13, root D"
     { actual: firstOf (fit plaits (observeWithBass 2 [ 2, 6, 0, 4, 11 ]))
     , expected: Just { bank: "Jazz", position: 11, transposition: 2, exact: true }
     }
-  assertEqual' "  McMullen Plaits: C mM9 (C E♭ G B D) → jazz mM9, root C"
+  assertEqual' "  Mica: C mM9 (C E♭ G B D) → jazz mM9, root C"
     { actual: firstOf (fit plaits (observeWithBass 0 [ 0, 3, 7, 11, 2 ]))
     , expected: Just { bank: "Jazz", position: 2, transposition: 0, exact: true }
     }
-  assertEqual' "  McMullen Plaits: ii–V–I in C → one Yellow setting at tonic C, all exact"
+  assertEqual' "  Mica: ii–V–I in C → one Yellow setting at tonic C, all exact"
     { actual: map (\s -> { bank: s.bank, transposition: s.transposition, inexact: s.inexact }) (head (fitProgression plaits cadence))
     , expected: Just { bank: "Yellow", transposition: 0, inexact: 0 }
     }

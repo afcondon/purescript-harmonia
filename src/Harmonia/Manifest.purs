@@ -23,7 +23,7 @@
 -- |
 -- | ## Who voices the chord
 -- |
--- | Some modules voice a chord themselves at play time (McMullen Plaits runs
+-- | Some modules voice a chord themselves at play time (Mica runs
 -- | `Harmonia.Lead` over the pitch classes, so where each note lands depends
 -- | on the chord before it). Others hold a fixed voicing per chord, designed
 -- | in register (Rings Chords: So What is a bass doubling plus a fourth stack,
@@ -105,7 +105,7 @@ type Slot =
 -- | semitones above the pitch reference (the root, 0), bottom to top, with
 -- | doublings allowed and notes below the root allowed (`-12` doubles the
 -- | root an octave down). Its pitch classes are exactly `intervals`.
--- | `Nothing` when the module voices the chord itself, as McMullen Plaits
+-- | `Nothing` when the module voices the chord itself, as Mica
 -- | does through `Harmonia.Lead`.
 type Entry =
   { position :: Int

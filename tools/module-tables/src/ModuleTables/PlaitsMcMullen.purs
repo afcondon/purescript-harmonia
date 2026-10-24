@@ -1,4 +1,4 @@
--- | `ModuleTables.PlaitsMcMullen` — the McMullen Plaits firmware's two C
+-- | `ModuleTables.PlaitsMcMullen` — the Mica firmware's two C
 -- | headers.
 -- |
 -- | `mcmullen_tables.h` is what the firmware is built from;

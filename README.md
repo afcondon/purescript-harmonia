@@ -378,7 +378,7 @@ from one table. See its README for the commands.
 |---|---|
 | `Harmonia.Lead` | instrument voicing: fixed candidates per style, chosen by motion |
 | `Harmonia.Manifest` | the shape of a module's chord tables |
-| `Harmonia.Modules.PlaitsMcMullen` | the McMullen Plaits firmware's banks and manifest |
+| `Harmonia.Modules.PlaitsMcMullen` | the Mica firmware's banks and manifest (Plaits, McMullen's tables) |
 
 ## Fitting chords to a module — `Harmonia.Fit`
 

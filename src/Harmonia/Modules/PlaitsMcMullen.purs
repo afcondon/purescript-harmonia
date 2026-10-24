@@ -1,4 +1,4 @@
--- | `Harmonia.Modules.PlaitsMcMullen` — what the McMullen Plaits firmware can
+-- | `Harmonia.Modules.PlaitsMcMullen` — what the Mica firmware (Plaits) can
 -- | play, as data.
 -- |
 -- | The firmware carries Joe McMullen's chord tables in two banks. The Yellow
@@ -174,8 +174,8 @@ entriesOf slot
 
 manifest :: Manifest
 manifest =
-  { firmware: "plaits-mcmullen"
-  , moduleName: "Mutable Instruments Plaits, McMullen firmware"
+  { firmware: "mica"
+  , moduleName: "Mutable Instruments Plaits, Mica firmware"
   , maxNotes: 5
   , pitch: "FREQUENCY plus V/OCT (per the transpose setting) sets the Yellow key's tonic, or the Jazz chord's root."
   , position: "HARMONICS (plus its CV) steps through the slot's entries; in the walk setting V/OCT adds one step per semitone."

@@ -8,19 +8,19 @@ For each firmware a `Harmonia.Modules.<Name>` module in the library holds the
 tables as data together with a `Harmonia.Manifest`. This tool only prints
 those values and decides where the files go.
 
-## McMullen Plaits
+## Mica (Plaits)
 
-The McMullen build of Mutable Instruments Plaits
+Mica, the McMullen-table build of Mutable Instruments Plaits
 (`Harmonia.Modules.PlaitsMcMullen`): every entry produced by `realize`, never
 typed in, and voiced at play time by the firmware's port of `Harmonia.Lead`
 (so each manifest entry has `"voicing": null`). Its outputs:
 
 | Flag | File | What it is |
 |---|---|---|
-| `--tables` | `mcmullen_tables.h` | the Yellow bank (18 chords in each of 16 modes) and the Jazz bank (20), as C |
+| `--tables` | `mcmullen_tables.h` | the Yellow bank (18 chords in each of 21 modes) and the Jazz bank (20), as C |
 | `--candidates` | `mcmullen_candidates.h` | `Harmonia.Lead.candidates` for every chord of every slot in every style, so the firmware only chooses among them |
 | `--golden` | `mcmullen_golden.h` | host-test vectors: walks over every slot and style, voiced by `Harmonia.Lead`, that the firmware's C++ voicer must reproduce note for note |
-| `--json` | `plaits-mcmullen.json` | the manifest, for readers that are not PureScript |
+| `--json` | `mica.json` | the manifest, for readers that are not PureScript |
 
 ## Rings Chords
 
@@ -55,8 +55,8 @@ and ignored.
 
 ## Run
 
-Everything, including the copies in the McMullen firmware tree (default
-`../../../plaits-mcmullen`, i.e. `music/plaits-mcmullen`; set `FIRMWARE` to
+Everything, including the copies in the Mica firmware tree (default
+`../../../plaits-mcmullen`, i.e. `music/plaits-mcmullen`, branch `mica`; set `FIRMWARE` to
 point elsewhere):
 
 ```
@@ -69,12 +69,12 @@ which is exactly
 ```
 spago run -- \
   --out out \
-  --json manifests/plaits-mcmullen.json \
+  --json manifests/mica.json \
   --rings-chords-json manifests/rings-chords.json \
   --tables ../../../plaits-mcmullen/plaits/dsp/chords/mcmullen_tables.h \
   --candidates ../../../plaits-mcmullen/plaits/dsp/chords/mcmullen_candidates.h \
   --golden ../../../plaits-mcmullen/plaits/test/mcmullen_golden.h \
-  --json ../../../plaits-mcmullen/mcmullen/plaits-mcmullen.json
+  --json ../../../plaits-mcmullen/mica/mica.json
 ```
 
 `spago run` with no arguments writes every output into `out/`; `--out DIR`

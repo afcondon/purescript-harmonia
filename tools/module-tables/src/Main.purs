@@ -46,7 +46,7 @@ outputs =
   [ { key: "tables", fileName: "mcmullen_tables.h", content: tablesHeader }
   , { key: "candidates", fileName: "mcmullen_candidates.h", content: candidatesHeader }
   , { key: "golden", fileName: "mcmullen_golden.h", content: goldenHeader }
-  , { key: "json", fileName: "plaits-mcmullen.json", content: print (manifestJson PlaitsMcMullen.manifest) }
+  , { key: "json", fileName: "mica.json", content: print (manifestJson PlaitsMcMullen.manifest) }
   , { key: "rings-chords-tables", fileName: "rings-chords/chord_tables.cc", content: RingsChordsTables.tablesSource }
   , { key: "rings-chords-header", fileName: "rings-chords/chord_tables.h", content: RingsChordsTables.tablesHeader }
   , { key: "rings-chords-json", fileName: "rings-chords/chords.json", content: print (manifestJson RingsChords.manifest) }
