@@ -15,6 +15,7 @@ import Test.GradedSpec (runGradedTests)
 import Test.OpenVoicingSpec (runOpenVoicingTests, runSpreadTests)
 import Test.PaletteSpec (runPaletteTests)
 import Test.ProgressionSpec (runProgressionTests)
+import Test.ProgressionKeySpec (runProgressionKeyTests)
 import Test.PropSpec (runPropTests)
 import Test.QuantiseSpec (runQuantiseTests)
 import Test.RecogniseSpec (runRecogniseTests)
@@ -44,6 +45,7 @@ main = do
   runFreedomTests
   runWalkTests
   runProgressionTests
+  runProgressionKeyTests
   runTransformTests
   runVaryTests
   runTrellisTests
