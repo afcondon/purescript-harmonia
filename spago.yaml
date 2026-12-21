@@ -30,11 +30,9 @@ package:
       - maybe
       - tuples
       - order-theory
+      - newtype
+      - strings
 workspace:
   packageSet:
-    registry: 77.13.1
-  extraPackages:
-    # Test-only path dep (the Galois-adjunction law suite for the quantiser).
-    # Before the next `spago publish` of harmonia, order-theory must itself be
-    # published and this pinned to a registry version range.
-    order-theory: "0.1.0"
+    registry: 87.4.0
+  extraPackages: {}
