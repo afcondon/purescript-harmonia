@@ -334,6 +334,83 @@ none is ever lost** — the other ten are outranked by a reading that describes 
 same notes just as well (a 6th chord *is* its relative minor 7th; a °7 has four
 equal roots), and the test names every one rather than pretending otherwise.
 
+## Voicing for an instrument — `Harmonia.Lead`
+
+`play` suits a score: the strategy shapes the first chord and least motion
+carries the rest. An instrument needs something else. Its style control has to
+be audible on *every* chord, its table mixes three-, four- and five-note chords
+(where `voiceLead` falls back to close position), and its register must not
+drift. `Harmonia.Lead` fixes the candidates instead of searching for them: each
+inversion of the close voicing, shaped by the style (`close` `drop2`
+`drop2and4` `spread` `quartal` `cluster`), then moved by octaves until its
+lowest note is in `[54, 66)`. `lead` only chooses among those, by
+`motionBetween` from the last voicing, with the bass in the bass breaking ties.
+
+```purescript
+import Harmonia.Lead (Style(..), leadAll)
+
+leadAll Drop2
+  [ { chord: Chord [0, 2, 5, 9], bass: 2 }     -- ii7
+  , { chord: Chord [2, 5, 7, 11], bass: 7 }    -- V7
+  , { chord: Chord [0, 4, 7, 11], bass: 0 } ]  -- Imaj7
+  -- D4 A4 C5 F5  ·  D4 G4 B4 F5  ·  C4 G4 B4 E5   (relative space, tonic at 60)
+```
+
+The tie-breaks are stated fully on purpose: a C++ firmware implements the same
+algorithm and is golden-tested against this module note for note.
+
+## Module tables — `Harmonia.Manifest` & `Harmonia.Modules`
+
+A chord module's firmware holds a fixed vocabulary, and software that drives
+the module has to know it exactly. A `Manifest` says what a module can play:
+banks of slots of entries, each entry's pitch classes, root and bass, and
+whether the pitch input moves the key (`Keyed`) or the root (`Rooted`).
+`Harmonia.Modules.PlaitsMcMullen` is the first: McMullen's Yellow table
+realized in sixteen modes, plus a twenty-chord Jazz bank, all produced by
+`realize` rather than typed in.
+
+`tools/module-tables` prints those values as the firmware's C header, its
+host-test golden vectors (voiced by `Harmonia.Lead`), and a JSON manifest
+(`tools/module-tables/manifests/`), so module, tests and software are built
+from one table. See its README for the commands.
+
+| Module | Role |
+|---|---|
+| `Harmonia.Lead` | instrument voicing: fixed candidates per style, chosen by motion |
+| `Harmonia.Manifest` | the shape of a module's chord tables |
+| `Harmonia.Modules.PlaitsMcMullen` | the Mica firmware's banks and manifest (Plaits, McMullen's tables) |
+
+## Fitting chords to a module — `Harmonia.Fit`
+
+A hardware chord module plays a fixed vocabulary, which `Harmonia.Manifest`
+describes as data. `Harmonia.Fit` answers the question an app asks of it: *here
+is the chord I want — what do I set the module to?* Every entry at each of the
+twelve transpositions of the module's pitch input is a `Placement` (bank, slot,
+position, and the pitch to set), and each is scored against the target with
+Recognise's own weights: a lost fifth is cheap, a lost third is not, an added
+9th is nearly free. Exact matches first, then score, then the target's root in
+the bass (Dm7 and F6 are the same notes; asked for Dm7, offer the ii7), then
+voice-leading distance.
+
+```purescript
+import Harmonia.Fit (fit, fitProgression)
+import Harmonia.Recognise (observe)
+
+-- yellow :: Manifest — McMullen's Yellow, one slot a mode, keyed
+_.placement.name <$> head (fit yellow (observe [2, 5, 9, 0]))
+  -- Just "Dm7": Ionian, position 15 (ii7), pitch input at C
+
+-- which ONE setting plays all of ii–V–I?
+head (fitProgression yellow [observe [2,5,9,0], observe [7,11,2,5], observe [0,4,7,11]])
+  -- Ionian at C: positions 15, 10, 12, all exact
+```
+
+On the module the bank, slot and key are set once and only the position moves
+per chord, so `fitWithin` answers inside what is already set, and
+`fitProgression` ranks whole settings by how well one of them plays the lot.
+There is no score floor — a module that cannot play the chord still has a
+nearest thing to play.
+
 ## Relationship to the School of Music
 
 `harmonia` is **complementary** to
@@ -376,6 +453,7 @@ thin adapter could hand `harmonia`'s output to PSoM for notation and playback.
 spago build              # the library
 spago test               # golden tests (McMullen Yellow + voice leading)
 spago run -p harmonia-example
+(cd tools/module-tables && ./generate.sh)   # module tables + firmware copies
 ```
 
 ## License
