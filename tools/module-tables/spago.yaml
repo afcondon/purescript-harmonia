@@ -27,4 +27,4 @@ workspace:
     harmonia:
       path: ../..
   packageSet:
-    registry: 77.13.1
+    registry: 88.0.1
